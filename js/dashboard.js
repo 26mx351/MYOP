@@ -1,0 +1,5 @@
+/* Customer dashboard */
+function open_(id){var d=db.filter(function(x){return x.id===id})[0];cfg=Object.assign({},C0,d.cfg);cur=id;go('studio')}
+function receipt_(id){var d=db.filter(function(x){return x.id===id})[0];if(d)showReceipt(d)}
+function rDash(){var m=db.filter(function(d){return d.owner===me()});$('dl').innerHTML=m.length?m.map(function(d){return'<div class="card"><div class="thumb">'+img(d)+'</div><h3>'+d.name+'</h3><span class="st '+d.status.split(' ')[0]+'">'+d.status+'</span>'+(d.note?'<p class="sub">Admin: '+d.note+'</p>':'')+'<div class="est"><small>Estimated price</small><b>'+fmtPrice(calcPrice(d).total)+'</b></div><p style="display:flex;flex-direction:column;gap:8px;margin-bottom:0"><button class="btn sm" onclick="receipt_('+d.id+')">View receipt</button><span style="display:flex;gap:8px"><button class="btn sm p" style="flex:1" onclick="open_('+d.id+')">Edit design</button><button class="btn sm" onclick="setCur('+d.id+');go(\'share\')">Share</button></span></p></div>'}).join(''):'<p class="sub">No plushies yet. Create your first one.</p>'}
+rDash();

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>MYOP – Start</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bagel+Fat+One&display=swap">
+<link rel="stylesheet" href="css/base.css">
+<link rel="stylesheet" href="css/home.css">
+</head><body data-root="" data-access="public" data-nav="home">
+<header id="hdr"></header>
+<main>
+<section id="home" class="on">
+<div class="lp-hero">
+<div class="copy">
+<h1><span>YOUR IMAGINATION.</span><span>YOUR PLUSHIE.</span></h1>
+<p class="lp-sub">Every plushie has a personality. Now you get to decide what yours looks like.</p>
+<div class="btns">
+<button class="lp-btn p" onclick="startCta()">Start creating</button>
+<button class="lp-btn s" id="hl" onclick="go('auth')">Login</button>
+</div>
+</div>
+<div class="stage" id="stage">
+<canvas id="gl" tabindex="0" aria-label="Interactive 3D teddy plushie. Drag to rotate, click to make it bounce."></canvas>
+<div class="load" id="load">Stuffing the plushie…</div>
+<div class="fallback" id="fb" aria-hidden="true"><svg viewBox="0 0 200 220" width="70%" style="max-width:340px"><circle cx="50" cy="45" r="26" fill="#f1dcc0"/><circle cx="150" cy="45" r="26" fill="#f1dcc0"/><circle cx="50" cy="45" r="13" fill="#ffc0cc"/><circle cx="150" cy="45" r="13" fill="#ffc0cc"/><ellipse cx="100" cy="165" rx="62" ry="52" fill="#f6e7d2"/><ellipse cx="100" cy="85" rx="70" ry="60" fill="#f6e7d2"/><ellipse cx="100" cy="105" rx="26" ry="19" fill="#fff4e6"/><circle cx="75" cy="80" r="6" fill="#3a2230"/><circle cx="125" cy="80" r="6" fill="#3a2230"/><ellipse cx="100" cy="97" rx="8" ry="5.5" fill="#c9566d"/></svg></div>
+<div class="bubble" id="bub" aria-live="polite">Hey! Nice to meet you!</div>
+<div class="tip">Meet your next favourite companion.</div>
+<button class="heart" style="right:12%;top:12%" id="hrt" aria-label="Send the plushie a heart"><svg width="42" height="42" viewBox="0 0 24 24"><path d="M12 21s-8-5.2-8-11a4.5 4.5 0 0 1 8-2.8A4.5 4.5 0 0 1 20 10c0 5.800-8 11-8 11z" fill="#e0667f" stroke="#4a2a3a" stroke-width="1.5"/></svg></button>
+<span class="deco" style="left:2%;top:46%;--r:-8deg">★</span>
+<span class="deco" style="right:4%;top:36%;color:#e0667f;font-size:22px">★</span>
+<span class="deco sw" style="left:6%;bottom:12%;background:var(--lav);--r:-10deg"></span>
+<span class="deco sw" style="right:8%;top:58%;background:var(--peach);--r:12deg;width:40px;height:40px"></span>
+<span class="deco lbl" style="left:12%;bottom:5%;--r:-4deg">hand-stitched</span>
+<span class="deco stitch" style="right:16%;top:26%;--r:-12deg"></span>
+<span class="deco btn-d" style="left:30%;top:3%"><span style="font-size:20px;line-height:1">••</span></span>
+<div class="hint"><span>Drag to rotate</span><button class="reset" id="rst">Reset view</button></div>
+</div>
+</div>
+<div class="lp-steps" id="discover"><h2>How MYOP works</h2><div class="lp-grid">
+<div class="lp-step"><b>1</b><h3>Design</h3><p>Pick a base, colours, face and accessories, or upload a drawing.</p></div>
+<div class="lp-step"><b>2</b><h3>Look around in 3D</h3><p>Spin your plushie 360° and zoom in on every detail.</p></div>
+<div class="lp-step"><b>3</b><h3>Validate</h3><p>See which parts are hard to sew before anything is made.</p></div>
+<div class="lp-step"><b>4</b><h3>Save and share</h3><p>Keep your creations and share them with friends.</p></div>
+</div></div>
+</section>
+</main>
+<div id="toast"></div>
+<script src="js/common.js"></script>
+<script src="js/home.js"></script>
+</body></html>

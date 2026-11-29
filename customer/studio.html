@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>MYOP – Studio</title>
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/studio.css">
+<link rel="stylesheet" href="../css/drawing.css">
+</head><body data-root="../" data-access="customer" data-nav="start">
+<div id="studio">
+<div class="top"><b>MYOP Studio</b><button class="t" data-mode="real">Realistic</button><button class="t" data-mode="wire">Wireframe</button><button class="t" data-mode="mat">Material</button><button class="t" id="exit">Dashboard</button></div>
+<div class="pnl l"><h4>HIERARCHY</h4><div class="tree" id="tree"></div></div>
+<div id="vp"><div id="views"><button class="t" data-v="f">Front</button><button class="t" data-v="s">Side</button><button class="t" data-v="b">Back</button><button class="t" data-v="r">Reset</button></div><div id="dims"></div></div>
+<div class="pnl"><h4 id="ptitle"></h4><div class="opts" id="opts"></div></div>
+<div class="bot"><button class="t" id="undo">Undo</button><button class="t" id="redo">Redo</button><button class="t" id="reset">Reset</button><button class="t" id="save">Save Design</button><button class="t" id="check" onclick="toValidate()">Check design</button><button class="t" id="priceBtn" title="View estimated price breakdown">Est. ₹499</button><span id="stat"></span><span id="sum"></span></div></div>
+<div id="toast"></div>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/controls/OrbitControls.js"></script>
+<script src="../js/common.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/three@0.128.0/examples/js/loaders/GLTFLoader.js"></script>
+<script src="../js/catalog.js"></script>
+<script src="../js/studio.js"></script>
+<script src="../js/status.js"></script>
+<script src="../js/drawing.js"></script>
+</body></html>

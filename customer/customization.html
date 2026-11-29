@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover"><title>MYOP – Create</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;800&display=swap">
+<link rel="stylesheet" href="../css/base.css">
+<link rel="stylesheet" href="../css/customer.css">
+</head><body data-root="../" data-access="customer" data-nav="start">
+<header id="hdr"></header>
+<main>
+<section id="start" class="on"><h2>How do you want to begin?</h2><p class="sub">Start fresh or let your drawing guide the design.</p><div class="row"><div class="card"><div class="thumb">🧸</div><h3>Build from scratch</h3><p class="sub">Choose a base plushie and customise everything.</p><button class="btn p" onclick="newDesign(1)">Open studio</button></div>
+<div class="card"><div class="thumb" id="upv">🖼️</div><h3>Upload a drawing</h3><p class="sub" id="uptxt">We pick up the main colour of your picture (full AI interpretation comes later).</p><input type="file" id="up" accept="image/*"><br><br><button class="btn p" id="upgo" style="display:none" onclick="go('studio')">Open in studio</button></div></div></section>
+</main>
+<div id="toast"></div>
+<script src="../js/common.js"></script>
+<script src="../js/customization.js"></script>
+</body></html>
