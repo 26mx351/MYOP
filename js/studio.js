@@ -16,7 +16,7 @@ Object.assign(OPT,CAT.opts());
 const SUB={};
 const TREE=[['Plushie','body'],['Head','body',1],['Body','body',1],['Left Arm','body',1],['Right Arm','body',1],['Left Leg','body',1],['Right Leg','body',1],['Eyes','eyes',1],['Mouth','mouth',1],['Ears','body',1],['Glasses','glasses',1],['Clothing','cloth',1],['Ornaments','orn',1],['Fabric','fabric',1],['Size','size',1],['Details','info']];
 const TITLE={body:'Body shape',cloth:'Clothing',glasses:'Glasses',eyes:'Eyes',mouth:'Mouth',size:'Height & size',orn:'Ornaments',fabric:'Fabric & colour',info:'Name & message'};
-const ICON={tee:'👕',hoodie:'🧥',sweater:'🧶',dress:'👗',shorts:'🩳',none:'∅',round:'◯',square:'▢',sun:'🕶',bow:'🎀',hat:'🎩',scarf:'🧣',badge:'🏅',tall:'↕',chubby:'↔',pointy:'▲',floppy:'〰'};
+const ICON={tee:'👕',hoodie:'🧥',sweater:'🧶',dress:'👗',shorts:'🩳',trousers:'👖',jacket:'🧥',none:'∅',round:'◯',square:'▢',sun:'🕶',bow:'🎀',hat:'🎩',cap:'🧢',scarf:'🧣',badge:'🏅',shoes:'👟',bag:'👜',tall:'↕',chubby:'↔',pointy:'▲',floppy:'〰'};
 function sel(o){const v=S[o[1]];return Array.isArray(v)?v.includes(o[2]):v===o[2]}
 function pick(o){const k=o[1],v=o[2];if(k=='acc'){const g=CAT.group(v);S.acc=S.acc.includes(v)?S.acc.filter(x=>x!=v):S.acc.filter(x=>CAT.group(x)!=g).concat(v)}else if(k=='hat')S.hat=S.hat==v?'none':v;else S[k]=v}
 function panel(){$('#ptitle').textContent=TITLE[cat];const w=$('#opts');w.innerHTML='';$$('#tree div').forEach(d=>d.classList.toggle('on',d.dataset.c==cat));
